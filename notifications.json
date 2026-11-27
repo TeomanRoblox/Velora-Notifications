@@ -4,5 +4,11 @@
     "title": "Velora bildirim sistemi",
     "message": "Uzaktan bildirim sistemi aktif. Sistem duyurularını buradan takip edebilirsin.",
     "type": "announcement"
+  },
+  {
+    "id": 2,
+    "title": "Velora — Test bildirimi",
+    "message": "Bu bir uzaktan bildirim testidir. Bu mesajı görüyorsan Velora bildirim bağlantısı çalışıyor.",
+    "type": "announcement"
   }
 ]
